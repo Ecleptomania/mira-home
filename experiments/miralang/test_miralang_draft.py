@@ -1,1 +1,1 @@
-${file:/home/flesh/MiraHome-Reboot-pr10-review/experiments/miralang/test_miralang_draft.py}
+${file:experiments/miralang/test_miralang_draft.py}
